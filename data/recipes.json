@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Creamy Tomato Pasta",
+    "cuisine": "Italian",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 30,
+    "ingredients": ["Pasta", "Canned Tomatoes", "Cream", "Garlic", "Onion"],
+    "isVegetarian": true,
+    "isVegan": false,
+    "instructions": "Cook pasta. Simmer tomatoes and cream with garlic and onion until thick. Combine with pasta. Serve hot."
+  },
+  {
+    "id": 2,
+    "title": "Chicken Stir Fry",
+    "cuisine": "Asian",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "ingredients": ["Chicken breast", "Broccoli", "Carrot", "Soy Sauce", "Ginger"],
+    "isVegetarian": false,
+    "isVegan": false,
+    "instructions": "Stir fry marinated chicken. Add hard vegetables like carrots and broccoli. Finish with sauce."
+  },
+  {
+    "id": 3,
+    "title": "Black Bean Tacos",
+    "cuisine": "Mexican",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 10,
+    "ingredients": ["Black Beans", "Corn Tortillas", "Salsa", "Avocado", "Lime"],
+    "isVegetarian": true,
+    "isVegan": true,
+    "instructions": "Warm tortillas. Top with spiced black beans, salsa, and crushed avocado. Squeeze lime juice over everything."
+  },
+  {
+    "id": 4,
+    "title": "Garlic Butter Shrimp",
+    "cuisine": "Mediterranean",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "ingredients": ["Shrimp", "Garlic", "Butter", "Lemon", "Parsley"],
+    "isVegetarian": false,
+    "isVegan": false,
+    "instructions": "Sauté garlic in butter. Add shrimp and cook until pink. Finish with lemon juice and parsley."
+  },
+  {
+    "id": 5,
+    "title": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "ingredients": ["Arborio Rice", "Mushrooms", "Onion", "Garlic", "Parmesan", "Chicken Broth"],
+    "isVegetarian": true,
+    "isVegan": false,
+    "instructions": "Sauté mushrooms and onion. Add rice and toast. Gradually add broth while stirring. Finish with parmesan."
+  },
+  {
+    "id": 6,
+    "title": "Vegetable Curry",
+    "cuisine": "Asian",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 35,
+    "ingredients": ["Potato", "Chickpeas", "Coconut Milk", "Curry Paste", "Onion", "Garlic"],
+    "isVegetarian": true,
+    "isVegan": true,
+    "instructions": "Sauté onion and garlic. Add curry paste, then vegetables and coconut milk. Simmer until tender."
+  },
+  {
+    "id": 7,
+    "title": "Classic Caesar Salad",
+    "cuisine": "American",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "ingredients": ["Romaine Lettuce", "Parmesan", "Croutons", "Caesar Dressing", "Lemon"],
+    "isVegetarian": true,
+    "isVegan": false,
+    "instructions": "Chop romaine. Toss with caesar dressing, parmesan shavings, and croutons. Squeeze lemon over top."
+  },
+  {
+    "id": 8,
+    "title": "Beef Tacos",
+    "cuisine": "Mexican",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "ingredients": ["Ground Beef", "Corn Tortillas", "Onion", "Tomato", "Lettuce", "Cheese", "Sour Cream"],
+    "isVegetarian": false,
+    "isVegan": false,
+    "instructions": "Brown ground beef with seasoning. Warm tortillas. Fill with beef, tomato, lettuce, cheese, and sour cream."
+  },
+  {
+    "id": 9,
+    "title": "Caprese Sandwich",
+    "cuisine": "Italian",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 5,
+    "ingredients": ["Ciabatta Bread", "Mozzarella", "Tomato", "Basil", "Balsamic Glaze"],
+    "isVegetarian": true,
+    "isVegan": false,
+    "instructions": "Toast ciabatta. Layer sliced mozzarella, tomato, and fresh basil. Drizzle with balsamic glaze."
+  },
+  {
+    "id": 10,
+    "title": "Pad Thai",
+    "cuisine": "Asian",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "ingredients": ["Rice Noodles", "Shrimp", "Egg", "Bean Sprouts", "Peanuts", "Lime", "Soy Sauce"],
+    "isVegetarian": false,
+    "isVegan": false,
+    "instructions": "Soak rice noodles. Stir fry shrimp and egg. Add noodles and sauce. Top with peanuts, bean sprouts, and lime."
+  },
+  {
+    "id": 11,
+    "title": "Guacamole",
+    "cuisine": "Mexican",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "ingredients": ["Avocado", "Lime", "Tomato", "Onion", "Cilantro", "Jalapeño"],
+    "isVegetarian": true,
+    "isVegan": true,
+    "instructions": "Mash avocados. Mix in diced tomato, onion, cilantro, and jalapeño. Season with lime juice and salt."
+  },
+  {
+    "id": 12,
+    "title": "Mediterranean Bowl",
+    "cuisine": "Mediterranean",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "ingredients": ["Chickpeas", "Cucumber", "Tomato", "Feta Cheese", "Olives", "Garlic"],
+    "isVegetarian": true,
+    "isVegan": false,
+    "instructions": "Roast chickpeas with garlic. Chop cucumber and tomato. Assemble bowl with chickpeas, feta, and olives."
+  }
+]
